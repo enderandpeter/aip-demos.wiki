@@ -11,3 +11,5 @@ However, at the moment they are still using Ubuntu Trusty (14.04) which comes wi
     sudo apt-get install -y php7.1 libapache2-mod-php7.1 php7.1-common php7.1-mysql php7.1-curl php7.1-mbstring php7.1-xml php7.1-zip
 
 Also note that the database root user that it provides by default does not have a password.
+
+In the Web IDE, if you go to the *Window* menu and click *Share...* you will see options for sharing access to the environment with others. If you created a Public workspace, many of the checkboxes for *Public* should already be selected.
