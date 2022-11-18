@@ -1,0 +1,1 @@
+This is the page for info about the [Search My Backyard](https://demos.aninternetpresence.net/search-my-backyard) web app. The current version that is live is based on [KnockoutJS](https://knockoutjs.com/). The new one uses [Vite](https://vitejs.dev/), [Inertia](https://inertiajs.com/), and [React](https://reactjs.org/).
