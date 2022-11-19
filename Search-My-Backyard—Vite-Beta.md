@@ -16,9 +16,9 @@ I tried [this strategy](https://laravel.com/docs/9.x/vite#environment-variables)
 
 ## Building and Running
 
-In a local environment, `npm dev` should be ran on the host machine. Errors occur when using this command in the container.
+In a local environment, `yarn dev` should be ran on the host machine. Errors occur when using this command in the container.
 
-In any published environment, use `npm build` to build the frontend files. Issue this command in the container.
+In any published environment, use `yarn build` to build the frontend files. Issue this command in the container.
 
 In local development, you might notice unstyled HTML flicker before the true styled HTML. Fortunately, this does not happen with the built files.
 
